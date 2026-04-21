@@ -1,0 +1,52 @@
+/* Write your CSS here */
+
+.Navbar-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-size: cover;
+  height: 80px;
+  width: 100%;
+  margin-bottom: 5%;
+  padding: 25px;
+}
+
+.Navbar-container dark {
+  background-color: #333333;
+}
+
+.Navbar-container light {
+  background-color: #dcdcdc;
+}
+
+.logo {
+  height: 50px;
+  width: 50px;
+}
+
+.files-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.files-name {
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 20px;
+  color: #1e293b;
+  margin-right: 20px;
+}
+
+.dark-light-coverter {
+  height: 50px;
+  width: 50px;
+}
+
+.button{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
